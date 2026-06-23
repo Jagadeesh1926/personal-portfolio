@@ -104,41 +104,6 @@ export default function Hero() {
         >
           {/* Hero Left Content */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-            <div
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '0.5rem',
-                padding: '0.5rem 1rem',
-                borderRadius: '9999px',
-                background: 'rgba(144, 97, 249, 0.08)',
-                border: '1px solid rgba(144, 97, 249, 0.2)',
-                alignSelf: 'flex-start',
-              }}
-            >
-              <span
-                style={{
-                  display: 'inline-block',
-                  width: '8px',
-                  height: '8px',
-                  borderRadius: '50%',
-                  background: 'var(--accent-cyan)',
-                  animation: 'pulse-slow 2s infinite alternate',
-                }}
-              />
-              <span
-                style={{
-                  fontSize: '0.85rem',
-                  fontWeight: 600,
-                  color: 'var(--accent-purple)',
-                  fontFamily: 'var(--font-heading)',
-                  letterSpacing: '0.05em',
-                  textTransform: 'uppercase',
-                }}
-              >
-                Available for Opportunities
-              </span>
-            </div>
 
             <h1
               style={{
