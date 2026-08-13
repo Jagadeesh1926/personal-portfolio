@@ -4,10 +4,10 @@ import { Github, Linkedin } from './Icons';
 import { personalInfo } from '../utils/data';
 
 const roles = [
-  "Full Stack Software Engineer",
-  "React & Next.js Specialist",
-  "UI/UX Dev Enthusiast",
-  "Problem Solver"
+  "AI & Machine Learning Graduate",
+  "Computer Vision Developer",
+  "Software Engineer",
+  "Python & Flutter Developer"
 ];
 
 export default function Hero() {
@@ -261,7 +261,7 @@ export default function Hero() {
                   fontWeight: 900,
                 }}
               >
-                AM
+                {personalInfo.name ? personalInfo.name.split(" ").map(n => n[0]).join("") : "GJ"}
               </div>
 
               {/* Orbital badges */}
@@ -279,7 +279,7 @@ export default function Hero() {
                   border: '1px solid rgba(144, 97, 249, 0.25)',
                 }}
               >
-                <span style={{ fontSize: '1.25rem' }}>💻</span>
+                <span style={{ fontSize: '1.25rem' }}>🐍</span>
                 <span
                   style={{
                     fontSize: '0.8rem',
@@ -287,7 +287,7 @@ export default function Hero() {
                     fontFamily: 'var(--font-heading)',
                   }}
                 >
-                  React
+                  Python
                 </span>
               </div>
 
@@ -305,7 +305,7 @@ export default function Hero() {
                   border: '1px solid rgba(6, 182, 212, 0.25)',
                 }}
               >
-                <span style={{ fontSize: '1.25rem' }}>🚀</span>
+                <span style={{ fontSize: '1.25rem' }}>📱</span>
                 <span
                   style={{
                     fontSize: '0.8rem',
@@ -313,7 +313,7 @@ export default function Hero() {
                     fontFamily: 'var(--font-heading)',
                   }}
                 >
-                  Next.js
+                  Flutter
                 </span>
               </div>
             </div>

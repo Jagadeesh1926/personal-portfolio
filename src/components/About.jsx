@@ -1,5 +1,4 @@
-import React from 'react';
-import { Award, Zap, Code, ShieldCheck } from 'lucide-react';
+import { Award, Zap, Code, ShieldCheck, Languages, Heart } from 'lucide-react';
 import { personalInfo } from '../utils/data';
 
 const valueProps = [
@@ -61,7 +60,7 @@ export default function About() {
                   flexShrink: 0,
                 }}
               >
-                AM
+                {personalInfo.name ? personalInfo.name.split(" ").map(n => n[0]).join("") : "GJ"}
               </div>
               <div>
                 <h3
@@ -227,6 +226,61 @@ export default function About() {
                     </div>
                   </div>
                 ))}
+              </div>
+            </div>
+
+            {/* Certifications, Interests, & Languages Grid */}
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+                gap: '1.25rem',
+                marginTop: '1rem',
+              }}
+            >
+              {/* Certifications Card */}
+              <div className="glass-card" style={{ padding: '1.25rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.75rem' }}>
+                  <Award size={18} className="text-gradient" />
+                  <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700 }}>Certifications</h4>
+                </div>
+                <ul style={{ listStyle: 'none', padding: 0, fontSize: '0.85rem', color: 'var(--text-secondary)', display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                  {personalInfo.certifications.map((cert, idx) => (
+                    <li key={idx} style={{ display: 'flex', alignItems: 'start', gap: '0.25rem' }}>
+                      <span>•</span> {cert}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* Languages Card */}
+              <div className="glass-card" style={{ padding: '1.25rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.75rem' }}>
+                  <Languages size={18} className="text-gradient" />
+                  <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700 }}>Languages</h4>
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  {personalInfo.languages.map((lang, idx) => (
+                    <span key={idx} style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--accent-cyan)', background: 'rgba(6, 182, 212, 0.07)', border: '1px solid rgba(6, 182, 212, 0.15)', padding: '0.2rem 0.5rem', borderRadius: '0.35rem' }}>
+                      {lang}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Interests Card */}
+              <div className="glass-card" style={{ padding: '1.25rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.75rem' }}>
+                  <Heart size={18} className="text-gradient" />
+                  <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1rem', fontWeight: 700 }}>Interests</h4>
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+                  {personalInfo.interests.map((interest, idx) => (
+                    <span key={idx} style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--accent-purple)', background: 'rgba(144, 97, 249, 0.07)', border: '1px solid rgba(144, 97, 249, 0.15)', padding: '0.2rem 0.5rem', borderRadius: '0.35rem' }}>
+                      {interest}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

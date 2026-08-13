@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Sun, Moon } from 'lucide-react';
+import { personalInfo } from '../utils/data';
 
 const navLinks = [
   { name: 'About', href: '#about' },
@@ -92,7 +93,7 @@ export default function Navbar() {
             letterSpacing: '-0.025em',
           }}
         >
-          <span className="text-gradient">&lt;Alex.dev /&gt;</span>
+          <span className="text-gradient">&lt;{personalInfo.name ? (personalInfo.name.split(" ")[1] || personalInfo.name.split(" ")[0]) : "Jagadeesh"}.dev /&gt;</span>
         </a>
 
         {/* Desktop Navigation */}

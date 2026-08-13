@@ -1,143 +1,120 @@
 export const personalInfo = {
-  name: "Alex Morgan",
-  title: "Full Stack Software Engineer",
-  subTitle: "Building scalable web architectures & high-performance user interfaces.",
-  bio: "I am a passionate software engineer with 4+ years of professional experience building web applications. I specialize in React, Node.js, TypeScript, and cloud architecture. I love solving complex technical challenges, optimizing performance, and translating business requirements into beautiful, maintainable codebases.",
-  email: "alex.morgan@example.com",
-  github: "https://github.com",
-  linkedin: "https://linkedin.com",
+  name: "Gubba Jagadeesh",
+  title: "AI & Software Engineer",
+  subTitle: "Computer Science & Engineering graduate specializing in Artificial Intelligence, Computer Vision, and Mobile Application Development.",
+  bio: "Detail-oriented and highly motivated Computer Science & Engineering graduate specializing in Artificial Intelligence. I possess a solid foundation in building data-driven, automated applications with strong technical expertise in Python, Flutter, and computer vision technologies. I have a demonstrated ability to collaborate effectively within engineering teams to deliver scalable software solutions, including real-time GPS tracking systems and automated face recognition tools.",
+  email: "jagadeeshshetty733@gmail.com",
+  phone: "+91-9121677299",
+  location: "Maddur, Telangana, India 509411",
+  github: "https://github.com/Jagadeesh1926",
+  linkedin: "https://linkedin.com", // Add complete LinkedIn URL if available
   resumeUrl: "#", // Add link to your PDF resume here
+  certifications: ["Artificial Intelligence Key Skills Assessment"],
+  interests: ["AI Innovations", "Strategic Gaming", "Badminton", "Traveling"],
+  languages: ["English", "Telugu", "Hindi"],
   stats: [
-    { label: "Years Experience", value: "4+" },
-    { label: "Projects Completed", value: "25+" },
-    { label: "Open Source Contribs", value: "500+" },
-    { label: "Happy Collaborators", value: "15+" }
+    { label: "B.Tech CGPA", value: "6.34/10" },
+    { label: "School CGPA", value: "10/10" },
+    { label: "Academic Projects", value: "2" },
+    { label: "Class XII", value: "74.5%" }
   ]
 };
 
 export const skills = {
-  frontend: [
-    { name: "React / Next.js", level: 95 },
-    { name: "TypeScript", level: 90 },
-    { name: "JavaScript (ES6+)", level: 95 },
-    { name: "HTML5 / CSS3 / Sass", level: 90 },
-    { name: "Redux / Zustand", level: 85 }
+  aiml: [
+    { name: "Computer Vision", level: 90 },
+    { name: "Face Recognition", level: 92 },
+    { name: "Image Processing", level: 88 },
+    { name: "Predictive Modeling", level: 80 },
+    { name: "ML Concepts", level: 85 }
   ],
-  backend: [
-    { name: "Node.js / Express", level: 90 },
-    { name: "Python / Django", level: 80 },
-    { name: "RESTful & GraphQL APIs", level: 90 },
-    { name: "SQL (PostgreSQL / MySQL)", level: 85 },
-    { name: "NoSQL (MongoDB / Redis)", level: 80 }
+  programming: [
+    { name: "Python", level: 90 },
+    { name: "Java", level: 75 },
+    { name: "C++", level: 80 },
+    { name: "Node.js", level: 70 },
+    { name: "HTML & CSS", level: 85 },
+    { name: "DSA / OOP", level: 82 }
   ],
-  devops: [
-    { name: "Docker", level: 85 },
-    { name: "AWS (S3, EC2, Lambda)", level: 80 },
-    { name: "Git / GitHub Actions", level: 90 },
-    { name: "Vercel / Netlify / Heroku", level: 90 }
+  tools: [
+    { name: "Flutter Framework", level: 88 },
+    { name: "OpenCV", level: 85 },
+    { name: "GPS Tracking", level: 90 },
+    { name: "Real-Time Streaming", level: 80 },
+    { name: "Git & GitHub", level: 85 },
+    { name: "Fleet Management", level: 80 }
   ]
 };
 
 export const experience = [
   {
-    role: "Senior Software Engineer",
-    company: "TechNova Solutions",
-    period: "2024 - Present",
+    role: "AI & Computer Vision Developer",
+    company: "Smart Attendance System (Academic Project)",
+    period: "March 2026",
     description: [
-      "Architected and built micro-frontend web applications using React and module federation, improving load times by 35%.",
-      "Led a team of 4 frontend engineers to rebuild the customer dashboard, resulting in a 40% increase in user retention.",
-      "Established CI/CD pipelines using GitHub Actions and Docker, reducing deployment cycle times by 50%.",
-      "Mentored junior developers, conducted code reviews, and championed clean code practices."
+      "Developed a high-efficiency computer vision-based attendance tracking tool leveraging Python and OpenCV.",
+      "Integrated and optimized robust face recognition algorithms to automate identity verification.",
+      "Completely eliminated manual logging errors for institutional use, improving tracking speed and reliability."
     ],
-    tags: ["React", "Next.js", "TypeScript", "Node.js", "Docker", "AWS"]
+    tags: ["Python", "OpenCV", "Computer Vision", "Face Recognition", "Algorithms"]
   },
   {
-    role: "Full Stack Developer",
-    company: "PixelPerfect Labs",
-    period: "2022 - 2024",
+    role: "Mobile App Developer",
+    company: "Vehicle Tracking System via Mobile GPS (Academic Project)",
+    period: "Nov 2025 - Mar 2026",
     description: [
-      "Developed high-throughput API endpoints in Node.js and Express, supporting over 100k daily active users.",
-      "Implemented state management systems using Redux Toolkit, significantly reducing prop-drilling and app complexity.",
-      "Optimized database queries and schema designs in PostgreSQL, improving response time by 20%.",
-      "Collaborated closely with UI/UX designers to translate Figma mockups into pixel-perfect, responsive components."
+      "Architected a cost-effective, scalable fleet management solution utilizing built-in mobile device sensors across Android and iOS platforms.",
+      "Enabled real-time GPS coordinate transmission via cellular networks (4G/5G) to a centralized cloud server for continuous, low-latency logistics monitoring.",
+      "Focused on building an accessible, high-performance architecture for seamless and reliable vehicle location data delivery."
     ],
-    tags: ["React", "Redux", "Express", "PostgreSQL", "Tailwind CSS"]
-  },
-  {
-    role: "Junior Web Developer",
-    company: "AppSpark Co.",
-    period: "2021 - 2022",
-    description: [
-      "Built responsive, mobile-first websites using JavaScript, Sass, and HTML5.",
-      "Integrated third-party APIs (Stripe, SendGrid, Auth0) for customer payment, mailing, and login systems.",
-      "Participated in agile ceremonies (scrums, retrospectives, sprint planning) to deliver milestones on time."
-    ],
-    tags: ["JavaScript", "HTML5", "CSS3", "Sass", "REST APIs"]
+    tags: ["Flutter", "Dart", "Android", "iOS", "GPS Integration", "Node.js", "Real-Time Data"]
   }
 ];
 
 export const education = [
   {
-    degree: "B.S. in Computer Science",
-    school: "Apex State University",
-    period: "2017 - 2021",
-    description: "Graduated Magna Cum Laude. Specialized in Software Engineering and Database Design. Active member of the ACM student chapter."
+    degree: "B.Tech. in Computer Science & Engineering (Artificial Intelligence)",
+    school: "Parul University (PIET)",
+    period: "2022 - 2026",
+    description: "Graduated with a focus on Artificial Intelligence and Machine Learning. CGPA: 6.34/10. Learned core AI/ML, OpenCV, software design, and database architectures."
   },
   {
-    degree: "Advanced Full-Stack Certification",
-    school: "Web Dev Bootcamp",
-    period: "2021",
-    description: "Intensive 6-month program covering MERN stack (MongoDB, Express, React, Node.js), system design, and software engineering practices."
+    degree: "Class XII (TSBIE)",
+    school: "Akshara Junior College",
+    period: "2022",
+    description: "Completed secondary education in Telangana State Board of Intermediate Education with a percentage of 74.50%."
+  },
+  {
+    degree: "Class X (BSET)",
+    school: "Keshava Reddy School",
+    period: "2020",
+    description: "Completed primary education with a perfect CGPA score of 10/10."
   }
 ];
 
 export const projects = [
   {
-    title: "QuantumTask - PM Dashboard",
-    description: "A collaborative project management application featuring real-time kanban boards, live chat, Gantt charts, and analytics dashboards.",
+    title: "Medicine Finder Web Application",
+    description: "An interactive web application for searching, filtering, and discovering generic medicine alternatives and active pharmaceutical ingredients in real time.",
     category: "Fullstack",
-    tags: ["Next.js", "Node.js", "Socket.io", "MongoDB", "Tailwind"],
-    githubLink: "https://github.com",
-    liveLink: "https://example.com"
+    tags: ["JavaScript", "Vite", "HTML5/CSS3", "Vercel", "GitHub"],
+    githubLink: "https://github.com/Jagadeesh1926/medicine-finder",
+    liveLink: "https://medicine-finder-jagadeesh.vercel.app"
   },
   {
-    title: "Aura - AI Content Generator",
-    description: "An AI-powered writer and image creator that leverages OpenAI's GPT-4 and DALL-E 3 models to write blog posts and design marketing content.",
+    title: "Smart Attendance System",
+    description: "A high-efficiency computer vision-based attendance tracking tool leveraging Python and OpenCV. Automatically detects and recognizes faces to eliminate manual logs.",
     category: "AI",
-    tags: ["React", "TypeScript", "OpenAI API", "Node.js", "Express"],
-    githubLink: "https://github.com",
-    liveLink: "https://example.com"
+    tags: ["Python", "OpenCV", "Computer Vision", "Face Recognition"],
+    githubLink: "https://github.com/Jagadeesh1926",
+    liveLink: "#"
   },
   {
-    title: "PulsePay - Crypto Wallet",
-    description: "A secure cryptocurrency wallet dashboard with real-time price tracking, gas estimation, transactions history, and wallet connect integration.",
-    category: "Web",
-    tags: ["React", "Ethers.js", "Chart.js", "Tailwind CSS"],
-    githubLink: "https://github.com",
-    liveLink: "https://example.com"
-  },
-  {
-    title: "E-Shop - Commerce Engine",
-    description: "A high-performance headless e-commerce store with server-side rendering, lightning-fast product filtering, and Stripe integration.",
-    category: "Fullstack",
-    tags: ["Next.js", "GraphQL", "Stripe", "PostgreSQL", "Sass"],
-    githubLink: "https://github.com",
-    liveLink: "https://example.com"
-  },
-  {
-    title: "FitTrack - Mobile Companion",
-    description: "A cross-platform workout logging and fitness tracker app featuring workout planning, body progress tracking, and custom notification routines.",
+    title: "Vehicle Tracking System via Mobile GPS",
+    description: "A cost-effective, scalable fleet management solution utilizing built-in mobile device sensors across Android and iOS platforms, with real-time GPS coordinate transmission.",
     category: "Mobile",
-    tags: ["React Native", "Expo", "Zustand", "SQLite"],
-    githubLink: "https://github.com",
-    liveLink: "https://example.com"
-  },
-  {
-    title: "SmartHome - IoT Dashboard",
-    description: "A real-time smart home monitor displaying power usage, smart bulb controls, temperature feeds, and custom automated schedules.",
-    category: "Web",
-    tags: ["React", "MQTT", "Node.js", "Chart.js"],
-    githubLink: "https://github.com",
-    liveLink: "https://example.com"
+    tags: ["Flutter", "Dart", "Node.js", "GPS Tracking", "Real-Time Streaming"],
+    githubLink: "https://github.com/Jagadeesh1926",
+    liveLink: "#"
   }
 ];

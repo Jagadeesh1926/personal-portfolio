@@ -155,7 +155,7 @@ export default function Contact() {
                   <div>
                     <h4 style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>CALL ME</h4>
                     <p style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-primary)' }}>
-                      +1 (555) 019-2834
+                      {personalInfo.phone}
                     </p>
                   </div>
                 </div>
@@ -176,7 +176,7 @@ export default function Contact() {
                   <div>
                     <h4 style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600 }}>LOCATION</h4>
                     <p style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-primary)' }}>
-                      San Francisco, CA
+                      {personalInfo.location}
                     </p>
                   </div>
                 </div>

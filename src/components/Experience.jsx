@@ -40,7 +40,7 @@ export default function Experience() {
             }}
           >
             <Briefcase size={18} />
-            Work History
+            Key Projects
           </button>
 
           <button

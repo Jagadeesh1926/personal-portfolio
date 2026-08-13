@@ -30,7 +30,7 @@ export default function Skills() {
                   display: 'flex',
                 }}
               >
-                <Code size={22} />
+                <Cpu size={22} />
               </div>
               <h3
                 style={{
@@ -40,12 +40,12 @@ export default function Skills() {
                   color: 'var(--text-primary)',
                 }}
               >
-                Frontend Dev
+                AI & Machine Learning
               </h3>
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-              {skills.frontend.map((skill, idx) => (
+              {skills.aiml.map((skill, idx) => (
                 <div key={idx} style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem', fontWeight: 600 }}>
                     <span style={{ color: 'var(--text-primary)' }}>{skill.name}</span>
@@ -92,7 +92,7 @@ export default function Skills() {
                   display: 'flex',
                 }}
               >
-                <Server size={22} />
+                <Code size={22} />
               </div>
               <h3
                 style={{
@@ -102,12 +102,12 @@ export default function Skills() {
                   color: 'var(--text-primary)',
                 }}
               >
-                Backend & APIs
+                Programming & Core CS
               </h3>
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-              {skills.backend.map((skill, idx) => (
+              {skills.programming.map((skill, idx) => (
                 <div key={idx} style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem', fontWeight: 600 }}>
                     <span style={{ color: 'var(--text-primary)' }}>{skill.name}</span>
@@ -152,7 +152,7 @@ export default function Skills() {
                   display: 'flex',
                 }}
               >
-                <Cpu size={22} />
+                <Server size={22} />
               </div>
               <h3
                 style={{
@@ -162,12 +162,12 @@ export default function Skills() {
                   color: 'var(--text-primary)',
                 }}
               >
-                DevOps & Architecture
+                Frameworks & Tools
               </h3>
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-              {skills.devops.map((skill, idx) => (
+              {skills.tools.map((skill, idx) => (
                 <div key={idx} style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem', fontWeight: 600 }}>
                     <span style={{ color: 'var(--text-primary)' }}>{skill.name}</span>
